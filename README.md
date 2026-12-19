@@ -66,7 +66,7 @@ projeto-web-nasa/
 1. **Clone o repositório** e entre na pasta do projeto:
 
 ```bash
-git clone [https://github.com/SEU_USUARIO/projeto-web-nasa.git](https://github.com/SEU_USUARIO/projeto-web-nasa.git)
+git clone [https://github.com/joaozinvls011/projeto-web-nasa.git](https://github.com/joaozinvls011/projeto-web-nasa.git)
 cd projeto-web-nasa
 ```
 
