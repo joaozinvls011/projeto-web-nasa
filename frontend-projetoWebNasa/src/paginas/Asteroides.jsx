@@ -28,7 +28,7 @@ function Asteroides() {
     let bateuData = true;
 
     if (dataAproximacao) {
-      const dataSelecionada = new Date(`${asteroide['data_aproximacao']}T00:00:00`);
+      const dataSelecionada = new Date(asteroide['data_aproximacao']);
 
       bateuData = dataSelecionada.toDateString() === dataAproximacao.toDateString();
     }
